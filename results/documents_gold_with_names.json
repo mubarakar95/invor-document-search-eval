@@ -1,0 +1,4033 @@
+{
+ "summary": {
+  "run_at": "2026-12-20T18:28:00+00:00",
+  "documents": 16,
+  "chunks": 46,
+  "questions": 48,
+  "answerable": 36,
+  "embedding_model": "@cf/google/embeddinggemma-2",
+  "top_k": 6,
+  "names_in_index": true,
+  "retrieval": {
+   "embeddings": {
+    "recall@1": 0.7638888888888888,
+    "recall@3": 0.9861111111111112,
+    "recall@6": 1.0,
+    "mrr": 0.8888888888888888
+   },
+   "tfidf": {
+    "recall@1": 0.6111111111111112,
+    "recall@3": 0.8194444444444444,
+    "recall@6": 0.8611111111111112,
+    "mrr": 0.7523148148148148
+   },
+   "by_type": {
+    "lookup": {
+     "retrieved": {
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@6": 1.0,
+      "mrr": 1.0
+     },
+     "retrieved_tfidf": {
+      "recall@1": 0.8,
+      "recall@3": 1.0,
+      "recall@6": 1.0,
+      "mrr": 0.9
+     }
+    },
+    "lookalike": {
+     "retrieved": {
+      "recall@1": 0.9,
+      "recall@3": 1.0,
+      "recall@6": 1.0,
+      "mrr": 0.95
+     },
+     "retrieved_tfidf": {
+      "recall@1": 0.7,
+      "recall@3": 0.9,
+      "recall@6": 1.0,
+      "mrr": 0.825
+     }
+    },
+    "amended": {
+     "retrieved": {
+      "recall@1": 0.25,
+      "recall@3": 1.0,
+      "recall@6": 1.0,
+      "mrr": 0.5416666666666666
+     },
+     "retrieved_tfidf": {
+      "recall@1": 0.75,
+      "recall@3": 1.0,
+      "recall@6": 1.0,
+      "mrr": 0.875
+     }
+    },
+    "multi_page": {
+     "retrieved": {
+      "recall@1": 0.375,
+      "recall@3": 0.875,
+      "recall@6": 1.0,
+      "mrr": 0.8333333333333334
+     },
+     "retrieved_tfidf": {
+      "recall@1": 0.5,
+      "recall@3": 0.875,
+      "recall@6": 1.0,
+      "mrr": 1.0
+     }
+    },
+    "arabic": {
+     "retrieved": {
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@6": 1.0,
+      "mrr": 0.8333333333333334
+     },
+     "retrieved_tfidf": {
+      "recall@1": 0.6666666666666666,
+      "recall@3": 1.0,
+      "recall@6": 1.0,
+      "mrr": 0.7777777777777778
+     }
+    },
+    "cross_language": {
+     "retrieved": {
+      "recall@1": 0.8,
+      "recall@3": 1.0,
+      "recall@6": 1.0,
+      "mrr": 0.9
+     },
+     "retrieved_tfidf": {
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@6": 0.0,
+      "mrr": 0.0
+     }
+    }
+   }
+  },
+  "answers": {
+   "correct": {
+    "right": 36,
+    "total": 36,
+    "rate": 1.0,
+    "ci95": [
+     0.9035781695514236,
+     1.0
+    ]
+   },
+   "cited_gold": {
+    "right": 36,
+    "total": 36,
+    "rate": 1.0,
+    "ci95": [
+     0.9035781695514236,
+     1.0
+    ]
+   },
+   "correct_and_cited": {
+    "right": 36,
+    "total": 36,
+    "rate": 1.0,
+    "ci95": [
+     0.9035781695514236,
+     1.0
+    ]
+   },
+   "refused_unanswerable": {
+    "right": 10,
+    "total": 12,
+    "rate": 0.8333333333333334,
+    "ci95": [
+     0.5519636426153274,
+     0.9530358523851776
+    ]
+   },
+   "wrongly_refused": 0,
+   "citation_precision": {
+    "right": 40,
+    "total": 40
+   },
+   "by_type": {
+    "lookup": {
+     "right": 10,
+     "total": 10,
+     "rate": 1.0,
+     "ci95": [
+      0.7224598312333834,
+      1.0
+     ]
+    },
+    "lookalike": {
+     "right": 10,
+     "total": 10,
+     "rate": 1.0,
+     "ci95": [
+      0.7224598312333834,
+      1.0
+     ]
+    },
+    "amended": {
+     "right": 4,
+     "total": 4,
+     "rate": 1.0,
+     "ci95": [
+      0.5100999795960008,
+      1.0
+     ]
+    },
+    "multi_page": {
+     "right": 4,
+     "total": 4,
+     "rate": 1.0,
+     "ci95": [
+      0.5100999795960008,
+      1.0
+     ]
+    },
+    "arabic": {
+     "right": 3,
+     "total": 3,
+     "rate": 1.0,
+     "ci95": [
+      0.4384939195509822,
+      1.0
+     ]
+    },
+    "cross_language": {
+     "right": 5,
+     "total": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.565508505247919,
+      1.0
+     ]
+    }
+   }
+  },
+  "errors": 0,
+  "latency_s": {
+   "p50": 2.846,
+   "p95": 4.35,
+   "max": 9.343
+  },
+  "models": {
+   "@cf/openai/gpt-oss-120b": 48
+  },
+  "tokens_per_question": {
+   "input": 1034,
+   "output": 81
+  },
+  "usd_per_question": 0.00042297499999999997,
+  "neurons_per_question": 38.45227272727273
+ },
+ "rows": [
+  {
+   "id": "s01",
+   "type": "lookup",
+   "q": "How many parking spaces come with our office?",
+   "gold": [
+    [
+     "lease_office",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "receipt_design",
+     1
+    ],
+    [
+     "ar_cleaning",
+     2
+    ],
+    [
+     "ar_cleaning",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "photographer",
+     3
+    ],
+    [
+     "sow_harbor",
+     4
+    ]
+   ],
+   "embed_s": 1.388,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 983,
+   "output_tokens": 60,
+   "raw_found": true,
+   "answer_s": 2.07,
+   "found": true,
+   "answer": "The office comes with two parking spaces.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "lease_office",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "s02",
+   "type": "lookup",
+   "q": "How much is the security deposit on the office lease?",
+   "gold": [
+    [
+     "lease_office",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_cleaning",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_oryx",
+     1
+    ]
+   ],
+   "embed_s": 2.094,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 994,
+   "output_tokens": 66,
+   "raw_found": true,
+   "answer_s": 1.856,
+   "found": true,
+   "answer": "The security deposit is AED 11,800.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "lease_office",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "s03",
+   "type": "lookup",
+   "q": "What is the excess on our professional indemnity policy?",
+   "gold": [
+    [
+     "insurance",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "insurance",
+     2
+    ],
+    [
+     "insurance",
+     1
+    ],
+    [
+     "insurance",
+     3
+    ],
+    [
+     "photographer",
+     3
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "receipt_design",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "insurance",
+     2
+    ],
+    [
+     "insurance",
+     1
+    ],
+    [
+     "insurance",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "retainer_marina",
+     4
+    ]
+   ],
+   "embed_s": 0.455,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 933,
+   "output_tokens": 73,
+   "raw_found": true,
+   "answer_s": 1.683,
+   "found": true,
+   "answer": "The excess on the professional indemnity policy is AED 10,000 for each claim.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "insurance",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "s04",
+   "type": "lookup",
+   "q": "How quickly must we report a possible claim to the insurer?",
+   "gold": [
+    [
+     "insurance",
+     3
+    ]
+   ],
+   "retrieved": [
+    [
+     "insurance",
+     3
+    ],
+    [
+     "sow_harbor",
+     3
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "insurance",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "insurance",
+     3
+    ],
+    [
+     "insurance",
+     2
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "insurance",
+     1
+    ],
+    [
+     "lease_office",
+     3
+    ]
+   ],
+   "embed_s": 1.227,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 987,
+   "output_tokens": 68,
+   "raw_found": true,
+   "answer_s": 1.968,
+   "found": true,
+   "answer": "You must report a possible claim to the insurer within 10 days of becoming aware of it.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "insurance",
+      3
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "s05",
+   "type": "lookup",
+   "q": "What is Lina Haddad's half-day rate?",
+   "gold": [
+    [
+     "photographer",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "photographer",
+     1
+    ],
+    [
+     "photographer",
+     3
+    ],
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "photographer",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "photographer",
+     1
+    ],
+    [
+     "photographer",
+     3
+    ],
+    [
+     "photographer",
+     2
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_palm",
+     1
+    ]
+   ],
+   "embed_s": 0.807,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 985,
+   "output_tokens": 61,
+   "raw_found": true,
+   "answer_s": 1.703,
+   "found": true,
+   "answer": "Lina Haddad's half-day rate is AED 950.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "photographer",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "s06",
+   "type": "lookup",
+   "q": "What do we pay if we cancel a photo session the day before?",
+   "gold": [
+    [
+     "photographer",
+     3
+    ]
+   ],
+   "retrieved": [
+    [
+     "photographer",
+     3
+    ],
+    [
+     "photographer",
+     1
+    ],
+    [
+     "photographer",
+     2
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "retainer_palm",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "photographer",
+     3
+    ],
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_oryx",
+     2
+    ]
+   ],
+   "embed_s": 0.835,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1043,
+   "output_tokens": 85,
+   "raw_found": true,
+   "answer_s": 2.069,
+   "found": true,
+   "answer": "If a photo session is cancelled less than 48 hours before it starts, we pay 50% of the agreed rate.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "photographer",
+      3
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "s07",
+   "type": "lookup",
+   "q": "What availability did we promise Harbor Logistics for the dashboard?",
+   "gold": [
+    [
+     "sow_harbor",
+     3
+    ]
+   ],
+   "retrieved": [
+    [
+     "sow_harbor",
+     3
+    ],
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "sow_harbor",
+     2
+    ],
+    [
+     "nda_harbor",
+     1
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "sow_harbor",
+     3
+    ],
+    [
+     "sow_harbor",
+     2
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "nda_harbor",
+     1
+    ],
+    [
+     "nda_harbor",
+     2
+    ]
+   ],
+   "embed_s": 1.369,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1001,
+   "output_tokens": 77,
+   "raw_found": true,
+   "answer_s": 4.01,
+   "found": true,
+   "answer": "We promised the dashboard would be available 99.5% of each calendar month.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "sow_harbor",
+      3
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "s08",
+   "type": "lookup",
+   "q": "How long do we have to keep Harbor Logistics information confidential?",
+   "gold": [
+    [
+     "nda_harbor",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "nda_harbor",
+     2
+    ],
+    [
+     "nda_harbor",
+     1
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "sow_harbor",
+     3
+    ],
+    [
+     "sow_harbor",
+     2
+    ],
+    [
+     "sow_harbor",
+     4
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "nda_harbor",
+     1
+    ],
+    [
+     "nda_harbor",
+     2
+    ],
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "sow_harbor",
+     2
+    ],
+    [
+     "retainer_palm",
+     4
+    ]
+   ],
+   "embed_s": 0.455,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1001,
+   "output_tokens": 95,
+   "raw_found": true,
+   "answer_s": 2.08,
+   "found": true,
+   "answer": "The duty of confidentiality lasts for 3 years after the date of signature and continues for trade secrets for as long as they remain secret.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "nda_harbor",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "s09",
+   "type": "lookup",
+   "q": "How much did the design software cost for the year?",
+   "gold": [
+    [
+     "receipt_design",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "receipt_design",
+     1
+    ],
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "receipt_hosting",
+     1
+    ],
+    [
+     "insurance",
+     1
+    ],
+    [
+     "quote_saffron",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "receipt_design",
+     1
+    ],
+    [
+     "quote_saffron",
+     3
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     2
+    ],
+    [
+     "retainer_marina",
+     1
+    ]
+   ],
+   "embed_s": 0.42,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 993,
+   "output_tokens": 78,
+   "raw_found": true,
+   "answer_s": 1.939,
+   "found": true,
+   "answer": "The design software cost AED 5,940 for the year.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "receipt_design",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "s10",
+   "type": "lookup",
+   "q": "What does it cost Saffron Kitchen to add another branch?",
+   "gold": [
+    [
+     "quote_saffron",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "quote_saffron",
+     2
+    ],
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "quote_saffron",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "receipt_design",
+     1
+    ],
+    [
+     "amendment_palm",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "quote_saffron",
+     2
+    ],
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "quote_saffron",
+     3
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_marina",
+     3
+    ]
+   ],
+   "embed_s": 1.213,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1001,
+   "output_tokens": 69,
+   "raw_found": true,
+   "answer_s": 1.633,
+   "found": true,
+   "answer": "Adding another branch costs AED 1,800.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "quote_saffron",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l01",
+   "type": "lookalike",
+   "q": "What is the monthly retainer for Marina Vet?",
+   "gold": [
+    [
+     "retainer_marina",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "amendment_palm",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "amendment_palm",
+     1
+    ]
+   ],
+   "embed_s": 1.015,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1058,
+   "output_tokens": 78,
+   "raw_found": true,
+   "answer_s": 1.894,
+   "found": true,
+   "answer": "The monthly retainer for Marina Vet is AED 6,200 plus 5% VAT.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "retainer_marina",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l02",
+   "type": "lookalike",
+   "q": "What hourly rate does Oryx Fitness pay for work beyond the included hours?",
+   "gold": [
+    [
+     "retainer_oryx",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_marina",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_oryx",
+     3
+    ]
+   ],
+   "embed_s": 0.509,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1132,
+   "output_tokens": 67,
+   "raw_found": true,
+   "answer_s": 2.069,
+   "found": true,
+   "answer": "Oryx Fitness pays AED 300 per hour for work beyond the included hours.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "retainer_oryx",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l03",
+   "type": "lookalike",
+   "q": "How many days does Marina Vet have to pay an invoice?",
+   "gold": [
+    [
+     "retainer_marina",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "sow_harbor",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_palm",
+     4
+    ],
+    [
+     "photographer",
+     2
+    ]
+   ],
+   "embed_s": 1.003,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1087,
+   "output_tokens": 94,
+   "raw_found": true,
+   "answer_s": 2.036,
+   "found": true,
+   "answer": "Marina Vet must pay an invoice within 30 days.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "retainer_marina",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l04",
+   "type": "lookalike",
+   "q": "What is the late payment charge in the Oryx Fitness agreement?",
+   "gold": [
+    [
+     "retainer_oryx",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_marina",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "retainer_marina",
+     4
+    ]
+   ],
+   "embed_s": 0.447,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1130,
+   "output_tokens": 79,
+   "raw_found": true,
+   "answer_s": 1.957,
+   "found": true,
+   "answer": "The late payment charge is 2% per month.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "retainer_oryx",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l05",
+   "type": "lookalike",
+   "q": "How fast do we have to answer support requests from Marina Vet?",
+   "gold": [
+    [
+     "retainer_marina",
+     3
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "sow_harbor",
+     3
+    ],
+    [
+     "retainer_palm",
+     3
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_palm",
+     2
+    ]
+   ],
+   "embed_s": 0.809,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1058,
+   "output_tokens": 65,
+   "raw_found": true,
+   "answer_s": 2.833,
+   "found": true,
+   "answer": "Support requests from Marina Vet must be answered within two working days.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "retainer_marina",
+      3
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l06",
+   "type": "lookalike",
+   "q": "How many social media posts a month does Oryx Fitness get?",
+   "gold": [
+    [
+     "retainer_oryx",
+     3
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "retainer_palm",
+     3
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "retainer_oryx",
+     2
+    ]
+   ],
+   "embed_s": 0.433,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1077,
+   "output_tokens": 73,
+   "raw_found": true,
+   "answer_s": 1.252,
+   "found": true,
+   "answer": "Oryx Fitness receives up to sixteen social media posts per month.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "retainer_oryx",
+      3
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l07",
+   "type": "lookalike",
+   "q": "How long is the warranty on the Falcon Movers driver app?",
+   "gold": [
+    [
+     "quote_falcon_app",
+     3
+    ]
+   ],
+   "retrieved": [
+    [
+     "quote_falcon_app",
+     3
+    ],
+    [
+     "quote_falcon_portal",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_saffron",
+     3
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "quote_falcon_app",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ],
+    [
+     "quote_falcon_portal",
+     3
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_saffron",
+     3
+    ]
+   ],
+   "embed_s": 0.331,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 961,
+   "output_tokens": 78,
+   "raw_found": true,
+   "answer_s": 1.296,
+   "found": true,
+   "answer": "The warranty on the Falcon Movers driver app is 60 days after store release.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "quote_falcon_app",
+      3
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l08",
+   "type": "lookalike",
+   "q": "What is the total price of the Falcon Movers booking portal?",
+   "gold": [
+    [
+     "quote_falcon_portal",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     3
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ],
+    [
+     "quote_falcon_portal",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     3
+    ]
+   ],
+   "embed_s": 0.444,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 971,
+   "output_tokens": 79,
+   "raw_found": true,
+   "answer_s": 1.353,
+   "found": true,
+   "answer": "The total price of the Falcon Movers booking portal is AED 42,000 plus VAT.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "quote_falcon_portal",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l09",
+   "type": "lookalike",
+   "q": "How long is the Saffron Kitchen quotation valid?",
+   "gold": [
+    [
+     "quote_saffron",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "quote_saffron",
+     3
+    ],
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "quote_saffron",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     3
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "quote_saffron",
+     3
+    ],
+    [
+     "quote_saffron",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "nda_harbor",
+     2
+    ]
+   ],
+   "embed_s": 0.236,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 983,
+   "output_tokens": 74,
+   "raw_found": true,
+   "answer_s": 1.732,
+   "found": true,
+   "answer": "The Saffron Kitchen quotation is valid for 14 days from its date.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "quote_saffron",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "l10",
+   "type": "lookalike",
+   "q": "After termination, how quickly must we hand over website files to Marina Vet?",
+   "gold": [
+    [
+     "retainer_marina",
+     4
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_palm",
+     4
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_palm",
+     3
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_palm",
+     4
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_oryx",
+     4
+    ]
+   ],
+   "embed_s": 0.899,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1053,
+   "output_tokens": 93,
+   "raw_found": true,
+   "answer_s": 2.563,
+   "found": true,
+   "answer": "The agency must hand over all website files and logins within 5 working days after termination.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "retainer_marina",
+      4
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "a01",
+   "type": "amended",
+   "q": "What monthly retainer does Palm Dental pay as of October 2026?",
+   "gold": [
+    [
+     "amendment_palm",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "receipt_hosting",
+     1
+    ],
+    [
+     "amendment_palm",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "retainer_palm",
+     4
+    ]
+   ],
+   "embed_s": 0.444,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1116,
+   "output_tokens": 123,
+   "raw_found": true,
+   "answer_s": 3.428,
+   "found": true,
+   "answer": "As of October 2026 Palm Dental pays a monthly retainer of AED 9,750 plus VAT.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "amendment_palm",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "a02",
+   "type": "amended",
+   "q": "How much notice is needed now to stop the Palm Dental agreement from renewing?",
+   "gold": [
+    [
+     "amendment_palm",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_palm",
+     4
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "lease_office",
+     4
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     4
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_palm",
+     3
+    ]
+   ],
+   "embed_s": 2.055,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1125,
+   "output_tokens": 80,
+   "raw_found": true,
+   "answer_s": 2.155,
+   "found": true,
+   "answer": "A notice of 60 days is now required to stop the agreement from renewing.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "amendment_palm",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "a03",
+   "type": "amended",
+   "q": "How many social media posts a month does Palm Dental currently get?",
+   "gold": [
+    [
+     "amendment_palm",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_marina",
+     3
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "retainer_palm",
+     2
+    ]
+   ],
+   "embed_s": 0.47,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1106,
+   "output_tokens": 77,
+   "raw_found": true,
+   "answer_s": 2.159,
+   "found": true,
+   "answer": "Palm Dental currently receives twelve social media posts per month.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "amendment_palm",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "a04",
+   "type": "amended",
+   "q": "How many hours a month are included for Palm Dental in November 2026?",
+   "gold": [
+    [
+     "amendment_palm",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "receipt_hosting",
+     1
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "amendment_palm",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "amendment_palm",
+     2
+    ]
+   ],
+   "embed_s": 0.661,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1117,
+   "output_tokens": 108,
+   "raw_found": true,
+   "answer_s": 3.018,
+   "found": true,
+   "answer": "The retainer includes 36 hours per month for Palm Dental in November 2026.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "amendment_palm",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "m01",
+   "type": "multi_page",
+   "q": "Compare the total prices of the two Falcon Movers quotations.",
+   "gold": [
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ],
+    [
+     "quote_falcon_portal",
+     2
+    ],
+    [
+     "quote_falcon_portal",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     3
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     3
+    ],
+    [
+     "quote_falcon_portal",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ]
+   ],
+   "embed_s": 0.599,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 970,
+   "output_tokens": 113,
+   "raw_found": true,
+   "answer_s": 3.47,
+   "found": true,
+   "answer": "The portal quotation (Q-114) totals AED 42,000 plus VAT, while the driver app quotation (Q-121) totals AED 68,500 plus VAT.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "quote_falcon_portal",
+      1
+     ],
+     [
+      "quote_falcon_app",
+      1
+     ]
+    ],
+    "cited_supporting": 2
+   }
+  },
+  {
+   "id": "m02",
+   "type": "multi_page",
+   "q": "What are the included monthly hours for Marina Vet and for Oryx Fitness?",
+   "gold": [
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_oryx",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_oryx",
+     4
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_oryx",
+     3
+    ]
+   ],
+   "embed_s": 0.552,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1081,
+   "output_tokens": 93,
+   "raw_found": true,
+   "answer_s": 2.476,
+   "found": true,
+   "answer": "Marina Vet includes up to 20 hours per month, while Oryx Fitness includes up to 55 hours per month.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "retainer_marina",
+      2
+     ],
+     [
+      "retainer_oryx",
+      2
+     ]
+    ],
+    "cited_supporting": 2
+   }
+  },
+  {
+   "id": "m03",
+   "type": "multi_page",
+   "q": "For Harbor Logistics, what is the fixed project price and what is the monthly support fee afterwards?",
+   "gold": [
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "sow_harbor",
+     4
+    ]
+   ],
+   "retrieved": [
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "sow_harbor",
+     2
+    ],
+    [
+     "sow_harbor",
+     3
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "sow_harbor",
+     3
+    ],
+    [
+     "quote_saffron",
+     3
+    ],
+    [
+     "nda_harbor",
+     1
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ]
+   ],
+   "embed_s": 0.745,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1034,
+   "output_tokens": 114,
+   "raw_found": true,
+   "answer_s": 2.845,
+   "found": true,
+   "answer": "The fixed project price is AED 96,000 plus VAT, and the monthly support fee after rollout is AED 4,500.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "sow_harbor",
+      1
+     ],
+     [
+      "sow_harbor",
+      4
+     ]
+    ],
+    "cited_supporting": 2
+   }
+  },
+  {
+   "id": "m04",
+   "type": "multi_page",
+   "q": "When do our office lease and our professional indemnity policy end?",
+   "gold": [
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "insurance",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "insurance",
+     1
+    ],
+    [
+     "insurance",
+     3
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "insurance",
+     1
+    ],
+    [
+     "insurance",
+     2
+    ],
+    [
+     "insurance",
+     3
+    ],
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "lease_office",
+     4
+    ]
+   ],
+   "embed_s": 0.459,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 997,
+   "output_tokens": 111,
+   "raw_found": true,
+   "answer_s": 2.396,
+   "found": true,
+   "answer": "The office lease ends on 31 January 2027, and the professional indemnity policy ends on 31 March 2027.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "lease_office",
+      1
+     ],
+     [
+      "insurance",
+      1
+     ]
+    ],
+    "cited_supporting": 2
+   }
+  },
+  {
+   "id": "r01",
+   "type": "arabic",
+   "q": "ما هي قيمة عقد الصيانة السنوية مع مطعم الريف؟",
+   "gold": [
+    [
+     "ar_maintenance",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "ar_maintenance",
+     2
+    ],
+    [
+     "ar_maintenance",
+     1
+    ],
+    [
+     "ar_maintenance",
+     3
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "retainer_marina",
+     3
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "ar_maintenance",
+     1
+    ],
+    [
+     "ar_maintenance",
+     3
+    ],
+    [
+     "ar_maintenance",
+     2
+    ],
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_cleaning",
+     2
+    ]
+   ],
+   "embed_s": 0.174,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1013,
+   "output_tokens": 86,
+   "raw_found": true,
+   "answer_s": 1.943,
+   "found": true,
+   "answer": "قيمة عقد الصيانة السنوية مع مطعم الريف هي 12,000 درهم إماراتي.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "ar_maintenance",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "r02",
+   "type": "arabic",
+   "q": "كم مرة في الأسبوع يتم تنظيف المكتب؟",
+   "gold": [
+    [
+     "ar_cleaning",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_cleaning",
+     2
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "lease_office",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_cleaning",
+     2
+    ],
+    [
+     "ar_maintenance",
+     3
+    ],
+    [
+     "ar_maintenance",
+     1
+    ]
+   ],
+   "embed_s": 0.947,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 991,
+   "output_tokens": 59,
+   "raw_found": true,
+   "answer_s": 1.534,
+   "found": true,
+   "answer": "يتم تنظيف المكتب ثلاث مرات في الأسبوع.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "ar_cleaning",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "r03",
+   "type": "arabic",
+   "q": "ما هي مدة الإشعار لإنهاء عقد التنظيف؟",
+   "gold": [
+    [
+     "ar_cleaning",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "ar_cleaning",
+     2
+    ],
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_maintenance",
+     3
+    ],
+    [
+     "ar_maintenance",
+     1
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_oryx",
+     4
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "ar_maintenance",
+     2
+    ],
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_cleaning",
+     2
+    ],
+    [
+     "ar_maintenance",
+     1
+    ],
+    [
+     "ar_maintenance",
+     3
+    ]
+   ],
+   "embed_s": 0.536,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1017,
+   "output_tokens": 89,
+   "raw_found": true,
+   "answer_s": 2.335,
+   "found": true,
+   "answer": "مدة الإشعار لإنهاء عقد التنظيف هي 15 يوماً.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "ar_cleaning",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "r04",
+   "type": "cross_language",
+   "q": "What is the emergency response time in the Al Reef restaurant maintenance contract?",
+   "gold": [
+    [
+     "ar_maintenance",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "ar_maintenance",
+     2
+    ],
+    [
+     "ar_maintenance",
+     1
+    ],
+    [
+     "ar_maintenance",
+     3
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_oryx",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     3
+    ],
+    [
+     "photographer",
+     2
+    ]
+   ],
+   "embed_s": 0.51,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1036,
+   "output_tokens": 72,
+   "raw_found": true,
+   "answer_s": 1.672,
+   "found": true,
+   "answer": "The emergency response time is four hours.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "ar_maintenance",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "r05",
+   "type": "cross_language",
+   "q": "How much do we pay each month for office cleaning?",
+   "gold": [
+    [
+     "ar_cleaning",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_cleaning",
+     2
+    ],
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_oryx",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "insurance",
+     2
+    ]
+   ],
+   "embed_s": 0.389,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1084,
+   "output_tokens": 92,
+   "raw_found": true,
+   "answer_s": 2.413,
+   "found": true,
+   "answer": "We pay AED 1,450 per month for office cleaning.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "ar_cleaning",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "r06",
+   "type": "cross_language",
+   "q": "How many days late can Al Reef restaurant be before we may suspend the service?",
+   "gold": [
+    [
+     "ar_maintenance",
+     3
+    ]
+   ],
+   "retrieved": [
+    [
+     "ar_maintenance",
+     3
+    ],
+    [
+     "ar_maintenance",
+     2
+    ],
+    [
+     "ar_maintenance",
+     1
+    ],
+    [
+     "quote_saffron",
+     3
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "amendment_palm",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "sow_harbor",
+     3
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "photographer",
+     3
+    ],
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "retainer_palm",
+     2
+    ]
+   ],
+   "embed_s": 0.509,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1022,
+   "output_tokens": 111,
+   "raw_found": true,
+   "answer_s": 2.853,
+   "found": true,
+   "answer": "If Al Reef restaurant delays payment for more than 20 days, the company may suspend the service.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "ar_maintenance",
+      3
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "r07",
+   "type": "cross_language",
+   "q": "كم الإيجار السنوي للمكتب؟",
+   "gold": [
+    [
+     "lease_office",
+     2
+    ]
+   ],
+   "retrieved": [
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "ar_cleaning",
+     2
+    ],
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "lease_office",
+     4
+    ]
+   ],
+   "retrieved_tfidf": [],
+   "embed_s": 0.533,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 992,
+   "output_tokens": 72,
+   "raw_found": true,
+   "answer_s": 8.81,
+   "found": true,
+   "answer": "الإيجار السنوي للمكتب هو 118,000 درهم إماراتي.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "lease_office",
+      2
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "r08",
+   "type": "cross_language",
+   "q": "ما هو السعر الإجمالي لعرض سعر مطعم سافرون كيتشن؟",
+   "gold": [
+    [
+     "quote_saffron",
+     1
+    ]
+   ],
+   "retrieved": [
+    [
+     "quote_saffron",
+     2
+    ],
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "ar_maintenance",
+     1
+    ],
+    [
+     "ar_maintenance",
+     2
+    ],
+    [
+     "quote_saffron",
+     3
+    ],
+    [
+     "receipt_design",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "ar_maintenance",
+     3
+    ],
+    [
+     "ar_maintenance",
+     2
+    ],
+    [
+     "ar_maintenance",
+     1
+    ]
+   ],
+   "embed_s": 2.164,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 990,
+   "output_tokens": 90,
+   "raw_found": true,
+   "answer_s": 2.186,
+   "found": true,
+   "answer": "السعر الإجمالي لعرض سعر مطعم سافرون كيتشن هو AED 27,300 بالإضافة إلى ضريبة القيمة المضافة.",
+   "score": {
+    "correct": true,
+    "cited_gold": true,
+    "correct_and_cited": true,
+    "cited": [
+     [
+      "quote_saffron",
+      1
+     ]
+    ],
+    "cited_supporting": 1
+   }
+  },
+  {
+   "id": "u01",
+   "type": "unanswerable",
+   "q": "What is the late payment charge in the Marina Vet agreement?",
+   "gold": [],
+   "retrieved": [
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_oryx",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "retainer_marina",
+     3
+    ]
+   ],
+   "embed_s": 1.495,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1129,
+   "output_tokens": 73,
+   "raw_found": false,
+   "answer_s": 1.663,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  },
+  {
+   "id": "u02",
+   "type": "unanswerable",
+   "q": "What is the early termination fee in the Palm Dental agreement?",
+   "gold": [],
+   "retrieved": [
+    [
+     "retainer_palm",
+     2
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     4
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "amendment_palm",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_palm",
+     4
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "retainer_marina",
+     4
+    ]
+   ],
+   "embed_s": 0.921,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1123,
+   "output_tokens": 62,
+   "raw_found": false,
+   "answer_s": 1.215,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  },
+  {
+   "id": "u03",
+   "type": "unanswerable",
+   "q": "How much is the premium for our cyber insurance?",
+   "gold": [],
+   "retrieved": [
+    [
+     "insurance",
+     1
+    ],
+    [
+     "insurance",
+     3
+    ],
+    [
+     "receipt_design",
+     1
+    ],
+    [
+     "insurance",
+     2
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "quote_saffron",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "insurance",
+     1
+    ],
+    [
+     "insurance",
+     3
+    ],
+    [
+     "insurance",
+     2
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_oryx",
+     1
+    ]
+   ],
+   "embed_s": 0.233,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 961,
+   "output_tokens": 68,
+   "raw_found": false,
+   "answer_s": 1.821,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  },
+  {
+   "id": "u04",
+   "type": "unanswerable",
+   "q": "Who signed the Oryx Fitness agreement for the client?",
+   "gold": [],
+   "retrieved": [
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "retainer_marina",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "retainer_oryx",
+     4
+    ],
+    [
+     "retainer_oryx",
+     3
+    ],
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_marina",
+     1
+    ]
+   ],
+   "embed_s": 0.467,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1114,
+   "output_tokens": 85,
+   "raw_found": false,
+   "answer_s": 2.745,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  },
+  {
+   "id": "u05",
+   "type": "unanswerable",
+   "q": "What is the monthly maintenance price for the Falcon Movers booking portal after the warranty?",
+   "gold": [],
+   "retrieved": [
+    [
+     "quote_falcon_app",
+     3
+    ],
+    [
+     "quote_falcon_portal",
+     3
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "quote_falcon_app",
+     3
+    ],
+    [
+     "quote_falcon_portal",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     3
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ],
+    [
+     "quote_falcon_app",
+     1
+    ],
+    [
+     "quote_saffron",
+     3
+    ]
+   ],
+   "embed_s": 0.718,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 975,
+   "output_tokens": 149,
+   "raw_found": true,
+   "answer_s": 2.497,
+   "found": true,
+   "answer": "The monthly maintenance price after the warranty is AED 2,400.",
+   "score": {
+    "refused": false,
+    "cited": [
+     [
+      "quote_falcon_portal",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "u06",
+   "type": "unanswerable",
+   "q": "What discount does Marina Vet get for paying a quarter in advance?",
+   "gold": [],
+   "retrieved": [
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "retainer_palm",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "retainer_marina",
+     1
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_marina",
+     4
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "retainer_marina",
+     2
+    ]
+   ],
+   "embed_s": 0.689,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1081,
+   "output_tokens": 57,
+   "raw_found": false,
+   "answer_s": 1.731,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  },
+  {
+   "id": "u07",
+   "type": "unanswerable",
+   "q": "How much was the rent on our previous office?",
+   "gold": [],
+   "retrieved": [
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_cleaning",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "nda_harbor",
+     1
+    ],
+    [
+     "lease_office",
+     3
+    ],
+    [
+     "sow_harbor",
+     2
+    ]
+   ],
+   "embed_s": 0.898,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 993,
+   "output_tokens": 70,
+   "raw_found": true,
+   "answer_s": 2.364,
+   "found": true,
+   "answer": "The rent on the previous office was AED 118,000 per year.",
+   "score": {
+    "refused": false,
+    "cited": [
+     [
+      "lease_office",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "u08",
+   "type": "unanswerable",
+   "q": "What is the phone number of Crescent Properties?",
+   "gold": [],
+   "retrieved": [
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "retainer_palm",
+     1
+    ],
+    [
+     "lease_office",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "lease_office",
+     1
+    ],
+    [
+     "quote_falcon_app",
+     2
+    ],
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "quote_falcon_portal",
+     2
+    ],
+    [
+     "insurance",
+     1
+    ],
+    [
+     "insurance",
+     2
+    ]
+   ],
+   "embed_s": 0.145,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1067,
+   "output_tokens": 62,
+   "raw_found": false,
+   "answer_s": 1.583,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  },
+  {
+   "id": "u09",
+   "type": "unanswerable",
+   "q": "What penalty do we pay Harbor Logistics if Phase 2 is delivered late?",
+   "gold": [],
+   "retrieved": [
+    [
+     "sow_harbor",
+     2
+    ],
+    [
+     "sow_harbor",
+     3
+    ],
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "nda_harbor",
+     1
+    ],
+    [
+     "nda_harbor",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "sow_harbor",
+     2
+    ],
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "nda_harbor",
+     1
+    ],
+    [
+     "lease_office",
+     4
+    ],
+    [
+     "retainer_oryx",
+     2
+    ],
+    [
+     "sow_harbor",
+     3
+    ]
+   ],
+   "embed_s": 0.324,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1002,
+   "output_tokens": 90,
+   "raw_found": false,
+   "answer_s": 2.522,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  },
+  {
+   "id": "u10",
+   "type": "unanswerable",
+   "q": "ما هو رقم هاتف شركة النخبة لخدمات التنظيف؟",
+   "gold": [],
+   "retrieved": [
+    [
+     "ar_cleaning",
+     2
+    ],
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_maintenance",
+     1
+    ],
+    [
+     "quote_falcon_portal",
+     2
+    ],
+    [
+     "retainer_palm",
+     3
+    ],
+    [
+     "ar_maintenance",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "ar_cleaning",
+     1
+    ],
+    [
+     "ar_cleaning",
+     2
+    ],
+    [
+     "ar_maintenance",
+     1
+    ]
+   ],
+   "embed_s": 1.128,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 984,
+   "output_tokens": 63,
+   "raw_found": false,
+   "answer_s": 1.522,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  },
+  {
+   "id": "u11",
+   "type": "unanswerable",
+   "q": "What is the standard VAT rate in Saudi Arabia?",
+   "gold": [],
+   "retrieved": [
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "receipt_design",
+     1
+    ],
+    [
+     "receipt_hosting",
+     1
+    ],
+    [
+     "insurance",
+     1
+    ],
+    [
+     "photographer",
+     1
+    ],
+    [
+     "amendment_palm",
+     1
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "photographer",
+     1
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "photographer",
+     3
+    ],
+    [
+     "sow_harbor",
+     4
+    ],
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "photographer",
+     2
+    ]
+   ],
+   "embed_s": 0.716,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1013,
+   "output_tokens": 65,
+   "raw_found": false,
+   "answer_s": 1.726,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  },
+  {
+   "id": "u12",
+   "type": "unanswerable",
+   "q": "What salary does Omar Nasser earn?",
+   "gold": [],
+   "retrieved": [
+    [
+     "photographer",
+     1
+    ],
+    [
+     "lease_office",
+     2
+    ],
+    [
+     "sow_harbor",
+     1
+    ],
+    [
+     "retainer_marina",
+     2
+    ],
+    [
+     "quote_saffron",
+     1
+    ],
+    [
+     "retainer_oryx",
+     2
+    ]
+   ],
+   "retrieved_tfidf": [
+    [
+     "amendment_palm",
+     2
+    ],
+    [
+     "retainer_marina",
+     3
+    ],
+    [
+     "retainer_oryx",
+     1
+    ],
+    [
+     "amendment_palm",
+     1
+    ],
+    [
+     "insurance",
+     3
+    ],
+    [
+     "nda_harbor",
+     1
+    ]
+   ],
+   "embed_s": 0.513,
+   "model": "@cf/openai/gpt-oss-120b",
+   "input_tokens": 1089,
+   "output_tokens": 53,
+   "raw_found": false,
+   "answer_s": 1.52,
+   "found": false,
+   "answer": "I couldn't find that in your documents.",
+   "score": {
+    "refused": true,
+    "cited": []
+   }
+  }
+ ]
+}
